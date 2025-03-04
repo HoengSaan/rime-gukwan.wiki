@@ -1,3 +1,5 @@
+如無追述，本Wiki所有內容皆以[CC BY-NC-SA 4.0證書](http://creativecommons.org/licenses/by-nc-sa/4.0/)發佈。
+
 ## [小欖詞庫資料](https://github.com/HoengSaan/rime-gukwan/wiki/%E5%B0%8F%E6%AC%96%E8%A9%9E%E5%BA%AB%E8%B3%87%E6%96%99)
 收錄部份小欖話特色辭彙。
 
