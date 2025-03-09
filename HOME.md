@@ -1,6 +1,6 @@
 如無追述，本Wiki所有內容皆以[CC BY-NC-SA 4.0證書](http://creativecommons.org/licenses/by-nc-sa/4.0/)發佈。
 
-## [如何安裝](https://github.com/HoengSaan/rime-gukwan/如何安裝)
+## [如何安裝](https://github.com/HoengSaan/rime-gukwan/wiki/如何安裝)
 簡單介紹如何安裝菊韻方案。
 
 ## [如何定製](https://github.com/HoengSaan/rime-gukwan/wiki/如何定製)
