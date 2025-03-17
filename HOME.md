@@ -1,18 +1,20 @@
 如無追述，本Wiki所有內容皆以[CC BY-NC-SA 4.0證書](http://creativecommons.org/licenses/by-nc-sa/4.0/)發佈。
 
-## [如何安裝](https://github.com/HoengSaan/rime-gukwan/wiki/如何安裝)
+部份頁移轉到Wordpress。
+
+## [如何安裝](https://zonsan.fc2.page/?p=1563)
 簡單介紹如何安裝菊韻方案。
 
-## [如何定製](https://github.com/HoengSaan/rime-gukwan/wiki/如何定製)
+## [如何定製](https://zonsan.fc2.page/?p=1569)
 關於如何定製適合自己口音既方案
 
-## [小欖詞庫資料](https://github.com/HoengSaan/rime-gukwan/wiki/小欖詞庫資料)
+## [小欖詞庫資料](https://zonsan.fc2.page/?p=1571)
 收錄部份小欖話特色辭彙。
 
-## [小欖話・沙田方言特徵](https://github.com/HoengSaan/rime-gukwan/wiki/小欖話・沙田方言特徵)
-小欖話以及沙田方言同廣州話主要異同，內容較爲複製，需基本音韻學智識
+## [小欖話特徵](https://zonsan.fc2.page/?p=1580)
+小欖話以及沙田方言同廣州話主要異同，內容較爲複雜，需基本音韻學智識
 
-## [菊韻拼音表](https://github.com/HoengSaan/rime-gukwan/wiki/%E8%8F%8A%E9%9F%BB%E6%8B%BC%E9%9F%B3%E8%A1%A8)
+## [菊韻拼音表](https://zonsan.fc2.page/?p=1583)
 本輸入法所採用之拼音標準。下爲現代音（附例字）。
 
 ### 聲母
