@@ -8,14 +8,7 @@
 ## [如何定製](https://zonsan.fc2.page/?p=1569)
 關於如何定製適合自己口音既方案
 
-## [小欖詞庫資料](https://zonsan.fc2.page/?p=1571)
-收錄部份小欖話特色辭彙。
-
-## [小欖話特徵](https://zonsan.fc2.page/?p=1580)
-小欖話以及沙田方言同廣州話主要異同，內容較爲複雜，需基本音韻學智識
-
-## [菊韻拼音表](https://zonsan.fc2.page/?p=1583)
-本輸入法所採用之拼音標準。下爲現代音（附例字）。
+## [方言說明](https://github.com/HoengSaan/rime-gukwan/blob/main/readme-dialect.md)
 
 ### 聲母
 
